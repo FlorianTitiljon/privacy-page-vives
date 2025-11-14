@@ -187,19 +187,6 @@ Blijven actief totdat:
 - De app wordt verwijderd
 - Het token verloopt (automatisch na lange inactiviteit)
 
-## 13. Contact
-
-Als u vragen heeft over dit privacybeleid of over hoe wij uw gegevens verwerken, neem dan contact met ons op:
-
-**App ontwikkelaar:** VIVES Hogeschool - Mobile IoT Apps  
-**Email:** [Voeg hier je email adres toe]  
-**Adres:** VIVES Hogeschool, Doorniksesteenweg 145, 8500 Kortrijk, België  
-**Website:** [https://www.vives.be](https://www.vives.be)
-
-Voor klachten over gegevensbescherming kunt u ook contact opnemen met de Belgische Gegevensbeschermingsautoriteit:
-- **Website:** [https://www.gegevensbeschermingsautoriteit.be](https://www.gegevensbeschermingsautoriteit.be)
-- **Email:** contact@apd-gba.be
-
 ## 14. Toestemming
 
 Door VIVES SimLab te gebruiken, stemt u in met dit privacybeleid en de verwerking van uw gegevens zoals hierin beschreven.
